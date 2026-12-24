@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://manhwa68.github.io/adultwebtoon/sitemap.xml
